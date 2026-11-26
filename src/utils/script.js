@@ -57,6 +57,15 @@ const data = {
         class: "",
       },
       {
+        title: "Bubbles Boom",
+        link: "https://wanuzia.github.io/bubbles-boom/",
+        linkTitle: "Bubbles Boom by Wanuzia",
+        description:
+          "Jogo interativo desenvolvido em HTML.",
+        image: "",
+        class: "",
+      },
+      {
         title: "Cubo - FullStack",
         link: "http://cubo-challenge-wanuzia.surge.sh/",
         linkTitle: "Cubo by Wanuzia",
