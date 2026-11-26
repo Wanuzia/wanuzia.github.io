@@ -40,7 +40,7 @@ export default function DrawerAppBar(props: Props) {
   };
 
   const drawer = (
-    <Box onClick={handleDrawerToggle} sx={{ textAlign: 'center' }}>
+    <Box onClick={handleDrawerToggle} sx={{ textAlign: 'center', backgroundColor: '#C44B03' }}>
       <Typography variant="h6" sx={{ my: 2 }}>
         Menu
       </Typography>
